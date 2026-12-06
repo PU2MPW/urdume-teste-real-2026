@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "project": "novo-projeto",
+  "columns": [
+    { "id": "backlog", "name": "Backlog", "limit": null },
+    { "id": "spec", "name": "Especificando", "limit": 2 },
+    { "id": "design", "name": "Desenhando", "limit": 2 },
+    { "id": "todo", "name": "A fazer", "limit": 5 },
+    { "id": "doing", "name": "Fazendo", "limit": 3 },
+    { "id": "review", "name": "Revisão", "limit": 3 },
+    { "id": "done", "name": "Feito", "limit": null }
+  ],
+  "cards": []
+}

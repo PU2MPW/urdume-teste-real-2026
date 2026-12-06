@@ -1,0 +1,116 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #17202a;
+  --muted: #5d6d7e;
+  --line: #dfe6ee;
+  --accent: #2563eb;
+  --warn-bg: #fff3cd;
+  --warn-text: #8a5a00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111820;
+    --surface: #1b2530;
+    --text: #e8eef5;
+    --muted: #9fb0c0;
+    --line: #2e3d4d;
+    --accent: #6ea8fe;
+    --warn-bg: #4a3600;
+    --warn-text: #ffd984;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+h1 { margin: 0; font-size: 1.25rem; }
+#project-name { margin: 2px 0 0; color: var(--muted); }
+.acoes { display: flex; gap: 8px; align-items: center; }
+
+button, select {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+
+.aviso-local {
+  font-size: 0.75rem;
+  color: var(--warn-text);
+  background: var(--warn-bg);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+#mensagem { margin: 0; padding: 0 20px; color: var(--muted); }
+#mensagem.erro { color: #c0392b; }
+
+#board {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.coluna {
+  flex: 0 0 260px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+}
+.coluna.excedida { border-color: #d98032; box-shadow: 0 0 0 2px var(--warn-bg); }
+
+.coluna h2 {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+}
+.coluna small { color: var(--muted); font-weight: 400; }
+
+.cartao {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 8px;
+  background: var(--bg);
+}
+.cartao h3 { margin: 0 0 6px; font-size: 0.9rem; }
+.cartao .meta { color: var(--muted); font-size: 0.75rem; margin-bottom: 8px; }
+.cartao select { width: 100%; min-height: 40px; }
+
+footer {
+  padding: 12px 20px 24px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+code { background: var(--surface); border: 1px solid var(--line); padding: 2px 6px; border-radius: 5px; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

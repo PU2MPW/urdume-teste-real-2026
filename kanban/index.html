@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel Urdume</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Painel Urdume</h1>
+        <p id="project-name">Carregando…</p>
+      </div>
+      <div class="acoes">
+        <span class="aviso-local">alterações locais</span>
+        <button id="reset" type="button">Resetar</button>
+        <button id="reload" type="button">Recarregar</button>
+      </div>
+    </header>
+    <p id="mensagem" role="status"></p>
+    <main id="board" aria-label="Quadro de tarefas"></main>
+    <footer>
+      Para gravar no arquivo, use o CLI:
+      <code>node scripts/kanban.js move &lt;id&gt; &lt;coluna&gt;</code>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

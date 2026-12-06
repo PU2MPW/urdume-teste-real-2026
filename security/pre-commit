@@ -1,0 +1,21 @@
+#!/bin/sh
+# Instale em .git/hooks/pre-commit (chmod +x). Roda a trava de segredos.
+set -eu
+
+ROOT=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
+SCANNER="$ROOT/scripts/check-secrets.js"
+
+if [ ! -f "$SCANNER" ]; then
+  echo "Urdume: scanner não encontrado em $SCANNER — commit bloqueado."
+  exit 1
+fi
+
+if ! node "$SCANNER" "$ROOT" --json > /tmp/urdume-secrets.$$.json 2>&1; then
+  cat /tmp/urdume-secrets.$$.json
+  rm -f /tmp/urdume-secrets.$$.json
+  echo "Urdume: segredos detectados. Corrija antes de commitar."
+  exit 1
+fi
+
+rm -f /tmp/urdume-secrets.$$.json
+exit 0

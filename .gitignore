@@ -1,0 +1,20 @@
+# Urdume — travas de segurança
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+credentials.json
+
+# Dependências e gerados
+node_modules/
+dist/
+build/
+coverage/
+*.tmp
+
+# Sistema
+.DS_Store
+Thumbs.db

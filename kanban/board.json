@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "project": "novo-projeto",
+  "columns": [
+    {
+      "id": "backlog",
+      "name": "Backlog",
+      "limit": null
+    },
+    {
+      "id": "spec",
+      "name": "Especificando",
+      "limit": 2
+    },
+    {
+      "id": "design",
+      "name": "Desenhando",
+      "limit": 2
+    },
+    {
+      "id": "todo",
+      "name": "A fazer",
+      "limit": 5
+    },
+    {
+      "id": "doing",
+      "name": "Fazendo",
+      "limit": 3
+    },
+    {
+      "id": "review",
+      "name": "Revisão",
+      "limit": 3
+    },
+    {
+      "id": "done",
+      "name": "Feito",
+      "limit": null
+    }
+  ],
+  "cards": [
+    {
+      "id": "task-61823df6-bbca-49e7-9c9d-0a4c4ffc2f06",
+      "columnId": "backlog",
+      "title": "RF-01 — Criar hábito",
+      "specId": "RF-01",
+      "priority": "media",
+      "createdAt": "2026-12-06T00:02:50.269Z"
+    },
+    {
+      "id": "task-ac8bc23b-d89c-4a55-b988-52311cd4b80f",
+      "columnId": "backlog",
+      "title": "RF-02 — Marcar hábito feito hoje",
+      "specId": "RF-02",
+      "priority": "media",
+      "createdAt": "2026-12-06T00:02:50.271Z"
+    },
+    {
+      "id": "task-a40cfa74-7c12-49f9-ae8b-e73119d49a9a",
+      "columnId": "backlog",
+      "title": "RF-03 — Calcular e exibir streak atual",
+      "specId": "RF-03",
+      "priority": "media",
+      "createdAt": "2026-12-06T00:02:50.271Z"
+    },
+    {
+      "id": "task-cb4870d1-f605-4eb9-b38f-927b27a7d803",
+      "columnId": "backlog",
+      "title": "RF-04 — Visualizar histórico recente",
+      "specId": "RF-04",
+      "priority": "media",
+      "createdAt": "2026-12-06T00:02:50.271Z"
+    },
+    {
+      "id": "task-3514c5e0-8256-4ee4-a6eb-fc3842179775",
+      "columnId": "backlog",
+      "title": "RF-05 — Persistir dados localmente",
+      "specId": "RF-05",
+      "priority": "media",
+      "createdAt": "2026-12-06T00:02:50.271Z"
+    }
+  ]
+}
